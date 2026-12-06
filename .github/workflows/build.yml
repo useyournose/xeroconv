@@ -71,6 +71,9 @@ jobs:
           cat > Dockerfile <<'EOF'
           FROM nginx:alpine
           COPY dist/ /usr/share/nginx/html/
+          LABEL org.opencontainers.image.source=https://github.com/useyournose/xeroconv
+          LABEL org.opencontainers.image.description="Xeroconv helps you to convert your Garmin Xero Files"
+          LABEL org.opencontainers.image.licenses=MIT
           EOF
 
       - name: Build and Push
