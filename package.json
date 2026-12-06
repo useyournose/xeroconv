@@ -18,13 +18,13 @@
   "scripts": {
     "start-old": "parcel src/index.html src/sitemap.txt src/robots.txt src/manifest.json src/js/service-worker.js",
     "start": "parcel",
-    "build-old": "parcel build src/index.html src/sitemap.txt src/robots.txt src/manifest.json src/js/service-worker.js",
-    "build": "parcel build",
+    "build-old": "parcel build src/index.html src/sitemap.txt src/robots.txt src/manifest.json src/js/service-worker.js --no-source-maps",
+    "build": "parcel build --no-source-maps",
     "bunbuild": "bun run ./scripts/bun-build.ts",
     "test": "bun test",
-    "predeploy-old": "rm -rf dist && rm -rf .parcel-cache && parcel build src/index.html src/sitemap.txt src/robots.txt src/manifest.json src/js/service-worker.js --public-url ./",
-    "predeploy": "rm -rf dist && rm -rf .parcel-cache && parcel build --public-url ./",
-    "predeploy-win": "rmdir dist /s /q && rmdir .parcel-cache /s /q  && parcel build src/index.html src/sitemap.txt src/robots.txt src/manifest.json src/js/service-worker.js --public-url ./",
+    "predeploy-old": "rm -rf dist && rm -rf .parcel-cache && parcel build src/index.html src/sitemap.txt src/robots.txt src/manifest.json src/js/service-worker.js --public-url ./ --no-source-maps",
+    "predeploy": "rm -rf dist && rm -rf .parcel-cache && parcel build --public-url ./ --no-source-maps",
+    "predeploy-win": "rmdir dist /s /q && rmdir .parcel-cache /s /q  && parcel build src/index.html src/sitemap.txt src/robots.txt src/manifest.json src/js/service-worker.js --public-url ./ --no-source-maps",
     "deploy": "gh-pages -d dist",
     "typecheck": "bun check"
   },
