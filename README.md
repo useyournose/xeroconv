@@ -23,7 +23,7 @@ As Garmin is a big and funny company and my code is fragile, here are the tested
 
 All commands are executed on the commandline in the folder.
 
-1. install bun https://bun.sh
+1. install Node.js and bun https://bun.sh (Parcel requires Node.js)
 1. run `bun install`
 1. run `bun run start`
 Parcel will create a local webserver on `http://localhost:1234` where the complete website runs. 
@@ -56,7 +56,7 @@ https://parceljs.org/
 
 ## building and updating
 
-1. install bun https://bun.sh
+1. install Node.js and bun https://bun.sh (Parcel requires Node.js)
 1. do the `bun install`
 1. do the `bun run build`
 1. do the `bun run start`
